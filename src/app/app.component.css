@@ -1,0 +1,45 @@
+.hero-container {
+  position: relative;
+  overflow: hidden;
+}
+
+.vector-bg {
+  position: absolute;
+  top: -129px;
+  right: 0px;
+  width: 450px;
+  height: 720px;
+  background: linear-gradient(135deg, #c1d4ed, #e0dafa);
+  border-radius: 90% 0% 0% 0%;
+  z-index: 0;
+    filter: blur(30px);
+}
+
+.text-section {
+  padding: 2rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  position: relative;
+  z-index: 2;
+}
+
+.hero-image img {
+  max-width: 100%;
+  height: auto;
+  position: relative;
+  z-index: 1;
+}
+
+.btn{
+       background: linear-gradient(135deg, #9083D5, #807593);
+       border-radius: 5px;
+}
+
+.fonth1{
+    font-size: 42px;
+}
+
+.btn:hover{
+  background-color: white;
+}

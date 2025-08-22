@@ -1,0 +1,42 @@
+.mat-toolbar {
+  display: flex;
+  justify-content: space-between;
+  padding: 0 40px;
+}
+
+.logo img{
+    padding-top: 6px;
+}
+.nav-links {
+  display: flex;
+  gap: 30px;
+}
+
+
+
+.mr-1 {
+    background: linear-gradient(135deg, #9083D5, #807593);
+    color: white;
+    z-index: 2;
+    border-radius: 20px;
+}
+
+.mr-2 {
+    background-color: aliceblue;
+    z-index: 2;
+    border-radius: 20px;
+}
+
+.mr-1:hover {
+  background: linear-gradient(135deg, #f1f3ef, #9083D5);
+  transform: scale(1.05);
+  color: black;
+  cursor: pointer;
+}
+
+.mr-2:hover {
+  background: linear-gradient(135deg, #9083D5, #9083D5);
+  transform: scale(1.05);
+  color: white;
+  cursor: pointer;
+}
